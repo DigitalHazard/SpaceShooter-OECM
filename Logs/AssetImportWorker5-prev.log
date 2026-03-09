@@ -1,0 +1,1267 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.3/staging' branch; Version is '6000.3.10f1 (e35f0c77bd8e) revision 14901004'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-KRONO5" at "2026-03-07T20:31:30.147797Z"
+OS: 'Windows 11  (10.0.26200) Professional' Language: 'en' Physical Memory: 32581 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-03-07T20:31:30Z
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.3.10f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker5
+-projectPath
+C:/Users/KRONO5/Documents/Unity/Unity Projects/SpaceShooterOECM
+-logFile
+Logs/AssetImportWorker5.log
+-srvPort
+52022
+-licensingIpc
+LicenseClient-KRONO5
+-job-worker-count
+9
+-background-job-worker-count
+8
+-gc-helper-count
+1
+-name
+AssetImport
+Successfully changed project path to: C:/Users/KRONO5/Documents/Unity/Unity Projects/SpaceShooterOECM
+C:/Users/KRONO5/Documents/Unity/Unity Projects/SpaceShooterOECM
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+Player connection [25284]  Target information:
+
+Player connection [25284]  * "[IP] 192.168.3.100 [Port] 0 [Flags] 2 [Guid] 1451962135 [EditorId] 1451962135 [Version] 1048832 [Id] WindowsEditor(7,KRONOS) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [25284]  * "[IP] 192.168.137.1 [Port] 0 [Flags] 2 [Guid] 1451962135 [EditorId] 1451962135 [Version] 1048832 [Id] WindowsEditor(7,KRONOS) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [25284] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [25284] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 9
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 3.82 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 6000.3.10f1 (e35f0c77bd8e)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.3.10f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/KRONO5/Documents/Unity/Unity Projects/SpaceShooterOECM/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce RTX 3070 Ti (ID=0x2482)
+    Vendor:   NVIDIA
+    VRAM:     8017 MB
+    Driver:   32.0.15.9571
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.3.10f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.3.10f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.3.10f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56664
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.10f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.001194 seconds.
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.17.4+4293ba1
+  Session Id:              43f13b84e5724d8096b15a17a3457345
+  Correlation Id:          32bd656ef5137255932a20c059276396
+  External correlation Id: 884410804982461421
+  Machine Id:              qh2/ebv3o6Upmp64sKNay71DJfQ=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-KRONO5" (connect: 0.00s, validation: 0.00s, handshake: 0.82s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-KRONO5-notifications" at "2026-03-07T20:31:30.9647833Z"
+[Licensing::Module] Licensing Background thread has ended after 0.82s
+- Loaded All Assemblies, in  0.352 seconds
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.331 seconds
+Domain Reload Profiling: 682ms
+	BeginReloadAssembly (120ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (35ms)
+	RebuildNativeTypeToScriptingClass (12ms)
+	initialDomainReloadingComplete (44ms)
+	LoadAllAssembliesAndSetupDomain (140ms)
+		LoadAssemblies (117ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (138ms)
+			TypeCache.Refresh (136ms)
+				TypeCache.ScanAssembly (126ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (0ms)
+	FinalizeReload (331ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (296ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (41ms)
+			SetLoadedEditorAssemblies (3ms)
+			BeforeProcessingInitializeOnLoad (69ms)
+			ProcessInitializeOnLoadAttributes (125ms)
+			ProcessInitializeOnLoadMethodAttributes (58ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 4673074332547-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+- Loaded All Assemblies, in  0.732 seconds
+Refreshing native plugins compatible for Editor in 1.25 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.634 seconds
+Domain Reload Profiling: 1363ms
+	BeginReloadAssembly (161ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (5ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (28ms)
+	RebuildCommonClasses (35ms)
+	RebuildNativeTypeToScriptingClass (10ms)
+	initialDomainReloadingComplete (37ms)
+	LoadAllAssembliesAndSetupDomain (485ms)
+		LoadAssemblies (328ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (241ms)
+			TypeCache.Refresh (164ms)
+				TypeCache.ScanAssembly (152ms)
+			BuildScriptInfoCaches (65ms)
+			ResolveRequiredComponents (8ms)
+	FinalizeReload (635ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (517ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (1ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (118ms)
+			ProcessInitializeOnLoadAttributes (294ms)
+			ProcessInitializeOnLoadMethodAttributes (96ms)
+			AfterProcessingInitializeOnLoad (4ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (4ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+Refreshing native plugins compatible for Editor in 0.92 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6920 unused Assets / (3.6 MB). Loaded Objects now: 7739.
+Memory consumption went from 156.7 MB to 153.1 MB.
+Total: 7.762900 ms (FindLiveObjects: 0.488100 ms CreateObjectMapping: 0.470100 ms MarkObjects: 5.124300 ms  DeleteObjects: 1.679200 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 267798.151275 seconds.
+  path: Assets/Stylized 2D Space Shooter - Free/Sprites/Large/Pickup_1_A_Large.png
+  artifactKey: Guid(5f90cd983b6d70341910b7cdeeb8af91) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Stylized 2D Space Shooter - Free/Sprites/Large/Pickup_1_A_Large.png using Guid(5f90cd983b6d70341910b7cdeeb8af91) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'cc6fc18c9108692a49026b92e4dc42f5') in 0.1060977 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/Stylized 2D Space Shooter - Free/Sprites/Small - No light/Pickup_3_B_Small_NoLight.png
+  artifactKey: Guid(190f4994934bd734688cd7e928bc2ace) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Stylized 2D Space Shooter - Free/Sprites/Small - No light/Pickup_3_B_Small_NoLight.png using Guid(190f4994934bd734688cd7e928bc2ace) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '575dd06b6e74da2df66df1c5ebc6738d') in 0.0118235 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Stylized 2D Space Shooter - Free/Sprites/Large/Ship_2_C_Large.png
+  artifactKey: Guid(8361dad9fb14b034892e971b5aec79bb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Stylized 2D Space Shooter - Free/Sprites/Large/Ship_2_C_Large.png using Guid(8361dad9fb14b034892e971b5aec79bb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b3443472781e4e56bc99abf3e133feb5') in 0.0136832 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Stylized 2D Space Shooter - Free/Sprites/Medium - No light/Enemy_3_A_Medium_NoLight.png
+  artifactKey: Guid(26447bdd5ea530345b519d76d8f62395) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Stylized 2D Space Shooter - Free/Sprites/Medium - No light/Enemy_3_A_Medium_NoLight.png using Guid(26447bdd5ea530345b519d76d8f62395) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '50a3b1483b8bd5a957c8d8caf5262172') in 0.0133953 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Stylized 2D Space Shooter - Free/Sprites/Large/Pickup_2_B_Large.png
+  artifactKey: Guid(29aaf157d0fb8e44583a5609bd51a296) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Stylized 2D Space Shooter - Free/Sprites/Large/Pickup_2_B_Large.png using Guid(29aaf157d0fb8e44583a5609bd51a296) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a786d1b5645447c25edee6d8eadc038a') in 0.0118255 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Stylized 2D Space Shooter - Free/Sprites/Large - No light/Enemy_3_A_Large_NoLight.png
+  artifactKey: Guid(369b741b49fac51408e400f6c124fc7c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Stylized 2D Space Shooter - Free/Sprites/Large - No light/Enemy_3_A_Large_NoLight.png using Guid(369b741b49fac51408e400f6c124fc7c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b3c7fff34c80a4226b52e1eb0ad10499') in 0.0136554 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Stylized 2D Space Shooter - Free/Sprites/Medium - No light/Enemy_1_C_Medium_NoLight.png
+  artifactKey: Guid(ac6b5187c4c1e3e4b98fd66b7080ea39) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Stylized 2D Space Shooter - Free/Sprites/Medium - No light/Enemy_1_C_Medium_NoLight.png using Guid(ac6b5187c4c1e3e4b98fd66b7080ea39) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '333ffa6789818b8ed535dd730b0014b5') in 0.013186 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Stylized 2D Space Shooter - Free/Sprites/Large - No light
+  artifactKey: Guid(3353f9d4ea67f29488541d5c3946aca0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Stylized 2D Space Shooter - Free/Sprites/Large - No light using Guid(3353f9d4ea67f29488541d5c3946aca0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'e65c8de48c58b8c1649fbbd9d57a1aa4') in 0.010817 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/Stylized 2D Space Shooter - Free/Sprites/Small - No light/Enemy_4_D_Small_NoLight.png
+  artifactKey: Guid(d29abc4783c05cd4182eede23ba076b0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Stylized 2D Space Shooter - Free/Sprites/Small - No light/Enemy_4_D_Small_NoLight.png using Guid(d29abc4783c05cd4182eede23ba076b0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'c3ee88a88d505a40aa14706d46cd4fee') in 0.0125418 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000010 seconds.
+  path: Assets/Stylized 2D Space Shooter - Free/Sprites/Large - No light/Pickup_1_C_Large_NoLight.png
+  artifactKey: Guid(83b1c47731e7e5a47b86eab552201a58) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Stylized 2D Space Shooter - Free/Sprites/Large - No light/Pickup_1_C_Large_NoLight.png using Guid(83b1c47731e7e5a47b86eab552201a58) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b6c93edd8a3d381fd7c491c85c835ecf') in 0.0133514 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000010 seconds.
+  path: Assets/Stylized 2D Space Shooter - Free/Sprites/Large - No light/Ship_2_D_Large_NoLight.png
+  artifactKey: Guid(32a77513ace95b649827916c6923047d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Stylized 2D Space Shooter - Free/Sprites/Large - No light/Ship_2_D_Large_NoLight.png using Guid(32a77513ace95b649827916c6923047d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '2b930bdbb2600df5588f858b5974429a') in 0.0127411 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Stylized 2D Space Shooter - Free/Sprites/Large - No light/Pickup_1_D_Large_NoLight.png
+  artifactKey: Guid(9b9adc2b6b66a9a4cbe2ea9d3795e485) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Stylized 2D Space Shooter - Free/Sprites/Large - No light/Pickup_1_D_Large_NoLight.png using Guid(9b9adc2b6b66a9a4cbe2ea9d3795e485) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'def14e85ba225364364033cc2f6ac93f') in 0.0142255 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Stylized 2D Space Shooter - Free/Sprites/Small - No light/Enemy_4_B_Small_NoLight.png
+  artifactKey: Guid(06828339c5c0be646b63e9f73657d5d5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Stylized 2D Space Shooter - Free/Sprites/Small - No light/Enemy_4_B_Small_NoLight.png using Guid(06828339c5c0be646b63e9f73657d5d5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'bf07085ecf41b9aa77ccdfc1243021d2') in 0.0129038 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Stylized 2D Space Shooter - Free/Sprites/Small
+  artifactKey: Guid(f2240da258433f2408f689fe17fc75c3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Stylized 2D Space Shooter - Free/Sprites/Small using Guid(f2240da258433f2408f689fe17fc75c3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '4b6cc10ca3c430ca29ffd8b1cbcf9257') in 0.00865 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000010 seconds.
+  path: Assets/Stylized 2D Space Shooter - Free/Sprites/Small/Enemy_3_A_Small.png
+  artifactKey: Guid(f8f5d0edf47947547b0b75388f5d204c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Stylized 2D Space Shooter - Free/Sprites/Small/Enemy_3_A_Small.png using Guid(f8f5d0edf47947547b0b75388f5d204c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'bd24e6d4eb97c7505d7baa54c6c6de52') in 0.0122377 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 3.280603 seconds.
+  path: Assets/Assets/Stylized 2D Space Shooter - Free/Sprites
+  artifactKey: Guid(f158d66483db5a046bffcb9850c731fc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Stylized 2D Space Shooter - Free/Sprites using Guid(f158d66483db5a046bffcb9850c731fc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a0d32b44e6fc318e8302f0b4cf7a9ee5') in 0.0119784 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000010 seconds.
+  path: Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Small/Ship_2_B_Small.png
+  artifactKey: Guid(113783b27ec57644c8546e829cd217ad) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Small/Ship_2_B_Small.png using Guid(113783b27ec57644c8546e829cd217ad) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'cfd982dc1dfa5e6cdf25d885fc36aef3') in 0.0140153 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Small/Ship_2_C_Small.png
+  artifactKey: Guid(73fc91329ea599f41a09bace6b5dbaf7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Small/Ship_2_C_Small.png using Guid(73fc91329ea599f41a09bace6b5dbaf7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'ed4ed2564738bfaf0041865951eca37f') in 0.0127758 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Small/Missile_C_Small.png
+  artifactKey: Guid(77f296e24a1b77d489485bacc850be60) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Small/Missile_C_Small.png using Guid(77f296e24a1b77d489485bacc850be60) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a638a551d540cbc58d40b795c68af79a') in 0.01195 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000010 seconds.
+  path: Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Small - No light/Enemy_4_C_Small_NoLight.png
+  artifactKey: Guid(4410ed0093e08684ba304ee68ab6ffd0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Small - No light/Enemy_4_C_Small_NoLight.png using Guid(4410ed0093e08684ba304ee68ab6ffd0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '2b533cf3f62450c541efc336aa192238') in 0.0112324 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Large/Pickup_3_C_Large.png
+  artifactKey: Guid(626fa3220ae22884aab267983a9be19d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Large/Pickup_3_C_Large.png using Guid(626fa3220ae22884aab267983a9be19d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '182dc7b3e8d8cc4ab56343e2bdfe7c9c') in 0.0116337 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Small/Pickup_1_D_Small.png
+  artifactKey: Guid(04bec3e1be154f44185c6a893d51c830) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Small/Pickup_1_D_Small.png using Guid(04bec3e1be154f44185c6a893d51c830) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '27c7911bb993151642049597af43f705') in 0.0120756 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000010 seconds.
+  path: Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Small - No light/Ship_1_C_Small_NoLight.png
+  artifactKey: Guid(2713ae041cc9d8f4783e1ded24721cbf) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Small - No light/Ship_1_C_Small_NoLight.png using Guid(2713ae041cc9d8f4783e1ded24721cbf) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '2891c675ffd9b42cee8fe68b1197da89') in 0.0127381 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000009 seconds.
+  path: Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Medium/Ship_1_B_Medium.png
+  artifactKey: Guid(71651a718f4c40b4b99b5a6f14c72c30) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Medium/Ship_1_B_Medium.png using Guid(71651a718f4c40b4b99b5a6f14c72c30) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '1def5b5518a062fe2e1fc82c331edbb1') in 0.0116898 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Large/Pickup_2_C_Large.png
+  artifactKey: Guid(6b26b7121ebc4074caf08e62e129eff4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Large/Pickup_2_C_Large.png using Guid(6b26b7121ebc4074caf08e62e129eff4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '1c2b6b340bc3ce845c689c555ee4de19') in 0.011767 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Assets/Stylized 2D Space Shooter - Free
+  artifactKey: Guid(af81e3799a57cd341a6f631087cc1ff1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Stylized 2D Space Shooter - Free using Guid(af81e3799a57cd341a6f631087cc1ff1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'bf7dfed488c03cdf47fabb4fb43d416e') in 0.0095326 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000010 seconds.
+  path: Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Small/Pickup_3_B_Small.png
+  artifactKey: Guid(d66ff8e17a1a9f74baab78a0bd045923) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Small/Pickup_3_B_Small.png using Guid(d66ff8e17a1a9f74baab78a0bd045923) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '65912570204cad27a2d5e1479ef29f6e') in 0.0128051 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Large/Missile_D_Large.png
+  artifactKey: Guid(1229edb283915954aa1f1a3fe7dd27a3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Large/Missile_D_Large.png using Guid(1229edb283915954aa1f1a3fe7dd27a3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '437315ef1e92ac69aeb73d8347df04b6') in 0.0121053 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Medium - No light/Ship_2_D_Medium_NoLight.png
+  artifactKey: Guid(bb31cdf545ada604c8ecaafab983bb4c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Medium - No light/Ship_2_D_Medium_NoLight.png using Guid(bb31cdf545ada604c8ecaafab983bb4c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '8bb5f0dcb8ecd9edf8455b2e60158403') in 0.0136786 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Small - No light/Ship_2_A_Small_NoLight.png
+  artifactKey: Guid(4974afe8aba8e6c4d88365788f419c25) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Small - No light/Ship_2_A_Small_NoLight.png using Guid(4974afe8aba8e6c4d88365788f419c25) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '917d300576f3bd91c9e6feaf0b50cfeb') in 0.0123657 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Large - No light/Pickup_2_E_Large_NoLight.png
+  artifactKey: Guid(7b92f246880a755409f36ce693614556) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Large - No light/Pickup_2_E_Large_NoLight.png using Guid(7b92f246880a755409f36ce693614556) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '09585cb3458decdf8815eadc7ccea57d') in 0.0133471 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Medium - No light/Ship_1_C_Medium_NoLight.png
+  artifactKey: Guid(fdbe071a5bc4e294cb28bb1c3de708f5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Medium - No light/Ship_1_C_Medium_NoLight.png using Guid(fdbe071a5bc4e294cb28bb1c3de708f5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '6b21d18ff4f3d967a96a29b62e20c8c4') in 0.0141144 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Medium - No light/Boss_1_B_Medium_NoLight.png
+  artifactKey: Guid(3823c268f39f7ad49998a3dc5a4cccc9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Medium - No light/Boss_1_B_Medium_NoLight.png using Guid(3823c268f39f7ad49998a3dc5a4cccc9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '0648d81f0fb65ee152f68da1f43dddd8') in 0.0124181 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Large - No light/Ship_2_A_Large_NoLight.png
+  artifactKey: Guid(f531b50935fe8f64fac828b6412220e4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Large - No light/Ship_2_A_Large_NoLight.png using Guid(f531b50935fe8f64fac828b6412220e4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '01aa27a80c63ebfbc374b6bf4c774ba2') in 0.0131333 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Large/Pickup_1_A_Large.png
+  artifactKey: Guid(5f90cd983b6d70341910b7cdeeb8af91) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Large/Pickup_1_A_Large.png using Guid(5f90cd983b6d70341910b7cdeeb8af91) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'af5263016dcffdf715fe97efc2f1a2b2') in 0.013659 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Medium/Ship_1_A_Medium.png
+  artifactKey: Guid(4a2c58b97584433418a837b65218a045) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Medium/Ship_1_A_Medium.png using Guid(4a2c58b97584433418a837b65218a045) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '112f4d55f9419f5837a7db87a6db2628') in 0.0149999 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000011 seconds.
+  path: Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Small/Enemy_4_D_Small.png
+  artifactKey: Guid(59b0353827958284b98c1a0d29901cf5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Small/Enemy_4_D_Small.png using Guid(59b0353827958284b98c1a0d29901cf5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '420a3c6999e4f8ed3c3b82390dda8fb9') in 0.0117472 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Large/Ship_2_C_Large.png
+  artifactKey: Guid(8361dad9fb14b034892e971b5aec79bb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Large/Ship_2_C_Large.png using Guid(8361dad9fb14b034892e971b5aec79bb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '4f1331469ee65c625ba9559bbbb73019') in 0.0110662 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Large - No light/Enemy_4_A_Large_NoLight.png
+  artifactKey: Guid(48e3efe9f7438a14f9eab4330bed0da5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Large - No light/Enemy_4_A_Large_NoLight.png using Guid(48e3efe9f7438a14f9eab4330bed0da5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'bc78d15e9af291303ef8872523f8698c') in 0.0107062 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Medium/Pickup_1_B_Medium.png
+  artifactKey: Guid(fc9311d8abea8db47ad2745b9bbb53bb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Medium/Pickup_1_B_Medium.png using Guid(fc9311d8abea8db47ad2745b9bbb53bb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '369e1c35ec8d1f9399c4314342bc85b7') in 0.0135007 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Large/Enemy_2_B_Large.png
+  artifactKey: Guid(3519fd60cfb78fc4aabc3486818618e0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Large/Enemy_2_B_Large.png using Guid(3519fd60cfb78fc4aabc3486818618e0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'f59acf2be3e20a3938b6ec1f1d8838f6') in 0.0123947 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Small/Enemy_2_B_Small.png
+  artifactKey: Guid(1e06a1a2503f8d74d942d37110d27fa3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Small/Enemy_2_B_Small.png using Guid(1e06a1a2503f8d74d942d37110d27fa3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '66563da3b069f8d519be5e169acf445f') in 0.011712 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000011 seconds.
+  path: Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Small/Missile_D_Small.png
+  artifactKey: Guid(228e144b3ca2cd142870ff07d4fa53f5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Small/Missile_D_Small.png using Guid(228e144b3ca2cd142870ff07d4fa53f5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a8ffbaf5dbc6ed6ab92cb1e9642d8bdd') in 0.0131622 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Medium - No light/Pickup_3_C_Medium_NoLight.png
+  artifactKey: Guid(4a62d38b6365b1b4a8e19173076367b0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Medium - No light/Pickup_3_C_Medium_NoLight.png using Guid(4a62d38b6365b1b4a8e19173076367b0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '6007e57797307c270d297c54553964b7') in 0.0118687 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Large - No light/Pickup_2_C_Large_NoLight.png
+  artifactKey: Guid(ab7dc66c345657b47809156ec4f67f91) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Large - No light/Pickup_2_C_Large_NoLight.png using Guid(ab7dc66c345657b47809156ec4f67f91) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'f96f8b64348130504b181498c6cae01f') in 0.0124034 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Small/Enemy_1_C_Small.png
+  artifactKey: Guid(38fce5fda7c03ed46b8f8e8c264be88a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Small/Enemy_1_C_Small.png using Guid(38fce5fda7c03ed46b8f8e8c264be88a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '750d99af44ddc0dda93450a754237523') in 0.0112158 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Small - No light/Enemy_4_A_Small_NoLight.png
+  artifactKey: Guid(f483adfc752c5b94cb1a85a8669a26d7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Small - No light/Enemy_4_A_Small_NoLight.png using Guid(f483adfc752c5b94cb1a85a8669a26d7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b508ed3c8976a1a0cbebeb24e1602fd0') in 0.0120287 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Medium - No light/Enemy_4_B_Medium_NoLight.png
+  artifactKey: Guid(7d9f183dc5ef3e34ca4e380c4b207449) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Medium - No light/Enemy_4_B_Medium_NoLight.png using Guid(7d9f183dc5ef3e34ca4e380c4b207449) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '25484ad8a29bc4fa37997b3f7116395b') in 0.0133287 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Small/Pickup_1_B_Small.png
+  artifactKey: Guid(4796f23bb31c05047829704e1b26e849) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Small/Pickup_1_B_Small.png using Guid(4796f23bb31c05047829704e1b26e849) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '3498a91cfb42e276b14ad5d94e473cef') in 0.0133022 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Small - No light/Boss_1_A_Small_NoLight.png
+  artifactKey: Guid(0aa62f3c51e38554eb50c0397df87f90) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Small - No light/Boss_1_A_Small_NoLight.png using Guid(0aa62f3c51e38554eb50c0397df87f90) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'c7bcf30cf146252707b966e2271d168b') in 0.0121197 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Large - No light/Pickup_3_E_Large_NoLight.png
+  artifactKey: Guid(e11cb1eaac2fcfb47b7e395bf34a45fe) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Large - No light/Pickup_3_E_Large_NoLight.png using Guid(e11cb1eaac2fcfb47b7e395bf34a45fe) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'f15bdead4444398b29371cd7b4de9a6b') in 0.0120055 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Medium - No light/Pickup_3_D_Medium_NoLight.png
+  artifactKey: Guid(665072abe67e46541a77d0923e59b8d1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Medium - No light/Pickup_3_D_Medium_NoLight.png using Guid(665072abe67e46541a77d0923e59b8d1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '0353ff4b30081179ea2e07c0518d63f5') in 0.0133659 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Small - No light/Enemy_2_B_Small_NoLight.png
+  artifactKey: Guid(59a1d99e90085514fb1a9058c67f2c54) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Small - No light/Enemy_2_B_Small_NoLight.png using Guid(59a1d99e90085514fb1a9058c67f2c54) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a7a666be00f243e3cb2635beea03017d') in 0.013169 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Medium - No light/Pickup_2_C_Medium_NoLight.png
+  artifactKey: Guid(815a7c805bf037d40947554ac30acc72) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Medium - No light/Pickup_2_C_Medium_NoLight.png using Guid(815a7c805bf037d40947554ac30acc72) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '9578607277089dbadcef47192eda2133') in 0.012111 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Large/Boss_1_B_Large.png
+  artifactKey: Guid(63667f7b2aa0c674aaf673daefa70015) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Large/Boss_1_B_Large.png using Guid(63667f7b2aa0c674aaf673daefa70015) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '58da7a17cc295d9f9ce4695156d09473') in 0.0134725 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Large/Missile_A_Large.png
+  artifactKey: Guid(7c318ac38eb0c9742a5cdf35c5f6d959) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Large/Missile_A_Large.png using Guid(7c318ac38eb0c9742a5cdf35c5f6d959) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'e5c3a1a9974f9d4f2ad7e41ecfa4824e') in 0.0120651 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000010 seconds.
+  path: Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Large - No light/Enemy_2_B_Large_NoLight.png
+  artifactKey: Guid(f093542f8de6db54c8f7e1136ba01c07) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Large - No light/Enemy_2_B_Large_NoLight.png using Guid(f093542f8de6db54c8f7e1136ba01c07) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '483f04bf62fcd04cab62801ff62229c7') in 0.0174454 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000011 seconds.
+  path: Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Large/Enemy_3_B_Large.png
+  artifactKey: Guid(46dd7cff60a276b4182d0160d7c6e7be) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Large/Enemy_3_B_Large.png using Guid(46dd7cff60a276b4182d0160d7c6e7be) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'daf8613b975ed4ee409b92ea10c08e37') in 0.0122223 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000010 seconds.
+  path: Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Medium/Enemy_3_B_Medium.png
+  artifactKey: Guid(818740ff7053677409557ac70aec2cbd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Medium/Enemy_3_B_Medium.png using Guid(818740ff7053677409557ac70aec2cbd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '5c4f1090ebf15d249f4838a2de06d47c') in 0.0135442 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Medium/Boss_1_B_Medium.png
+  artifactKey: Guid(6e84bdafa53058c4dbe39d87e2ff06b1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Medium/Boss_1_B_Medium.png using Guid(6e84bdafa53058c4dbe39d87e2ff06b1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '3388e29d639497dcc21886e1863bec3e') in 0.0129106 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Medium/Ship_1_C_Medium.png
+  artifactKey: Guid(9ffdeca0da196d44f80ca3e8fdfbf684) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Medium/Ship_1_C_Medium.png using Guid(9ffdeca0da196d44f80ca3e8fdfbf684) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '7f8ed44e837be2340188210a63ceb635') in 0.0135072 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000010 seconds.
+  path: Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Large - No light/Pickup_1_D_Large_NoLight.png
+  artifactKey: Guid(9b9adc2b6b66a9a4cbe2ea9d3795e485) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Large - No light/Pickup_1_D_Large_NoLight.png using Guid(9b9adc2b6b66a9a4cbe2ea9d3795e485) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '23d464d4944ed30de414b53c761d0cd9') in 0.0127617 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Medium/Missile_B_Medium.png
+  artifactKey: Guid(da523ed5c48806d4eb784bc9360ed0de) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Medium/Missile_B_Medium.png using Guid(da523ed5c48806d4eb784bc9360ed0de) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '8cc5791e903f20cd701b86033d78e7b3') in 0.0122082 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000011 seconds.
+  path: Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Small
+  artifactKey: Guid(f2240da258433f2408f689fe17fc75c3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Small using Guid(f2240da258433f2408f689fe17fc75c3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'ee9947495dfc5ada422ad1780eadd31f') in 0.0078758 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Small/Ship_1_B_Small.png
+  artifactKey: Guid(1fe3e86f4e6f96348ac11426685fc224) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Small/Ship_1_B_Small.png using Guid(1fe3e86f4e6f96348ac11426685fc224) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '14edfe3d0eea46b451261a453e083f22') in 0.0118461 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Small - No light
+  artifactKey: Guid(5794faa94cff7984fbe93e5ee77b43b5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Stylized 2D Space Shooter - Free/Sprites/Small - No light using Guid(5794faa94cff7984fbe93e5ee77b43b5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'cd7241511df3022eff5de6950a128418') in 0.006693 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 1.262857 seconds.
+  path: Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites
+  artifactKey: Guid(f158d66483db5a046bffcb9850c731fc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites using Guid(f158d66483db5a046bffcb9850c731fc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'f79e3040338153ece5fa8c6a1b7c3e7f') in 0.0100196 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000011 seconds.
+  path: Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Small/Ship_2_B_Small.png
+  artifactKey: Guid(113783b27ec57644c8546e829cd217ad) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Small/Ship_2_B_Small.png using Guid(113783b27ec57644c8546e829cd217ad) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '1b0067d6ecbd8e5132856fb434350db7') in 0.0112808 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000010 seconds.
+  path: Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Small/Ship_2_C_Small.png
+  artifactKey: Guid(73fc91329ea599f41a09bace6b5dbaf7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Small/Ship_2_C_Small.png using Guid(73fc91329ea599f41a09bace6b5dbaf7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '88c75d4d1d16cfbd841735ea1bf97a5f') in 0.0117648 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Small/Missile_C_Small.png
+  artifactKey: Guid(77f296e24a1b77d489485bacc850be60) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Small/Missile_C_Small.png using Guid(77f296e24a1b77d489485bacc850be60) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'dff7f60887d0e945ae3e3341565e4b24') in 0.010722 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Large - No light/Pickup_3_B_Large_NoLight.png
+  artifactKey: Guid(595c4f028c967064b89d15b271d4f8d3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Large - No light/Pickup_3_B_Large_NoLight.png using Guid(595c4f028c967064b89d15b271d4f8d3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'ebf8aa26920ec500c80fb9227c531cd0') in 0.0144395 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000011 seconds.
+  path: Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Large - No light/Ship_2_B_Large_NoLight.png
+  artifactKey: Guid(ee2167253aa60034daa0fefac4dfa4a4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Large - No light/Ship_2_B_Large_NoLight.png using Guid(ee2167253aa60034daa0fefac4dfa4a4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '67db6741a2a77acb4ac2d2065fbd65b2') in 0.0111637 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Small - No light/Pickup_3_A_Small_NoLight.png
+  artifactKey: Guid(713cae21de05f50478e9c6060780168d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Small - No light/Pickup_3_A_Small_NoLight.png using Guid(713cae21de05f50478e9c6060780168d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '16229db3b0d3069f2276c133f3fbbf0c') in 0.0121046 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000010 seconds.
+  path: Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Large - No light/Ship_1_C_Large_NoLight.png
+  artifactKey: Guid(c5b7d2306ee5b1e4b87682cd2362b278) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Large - No light/Ship_1_C_Large_NoLight.png using Guid(c5b7d2306ee5b1e4b87682cd2362b278) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b19454d5cff365f942dc9e1f638f9039') in 0.0126858 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000011 seconds.
+  path: Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Medium/Pickup_1_A_Medium.png
+  artifactKey: Guid(1f962794decd2ba46b58b7fbcb6d786a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Medium/Pickup_1_A_Medium.png using Guid(1f962794decd2ba46b58b7fbcb6d786a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '78e15538a0f8e4657f481b19f07152fe') in 0.0122674 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000011 seconds.
+  path: Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Small/Enemy_1_D_Small.png
+  artifactKey: Guid(8e3dba757ca69914da0a4a1c8783fd86) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Small/Enemy_1_D_Small.png using Guid(8e3dba757ca69914da0a4a1c8783fd86) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a075ad6f10c3cf9f34f1be4494a58fa0') in 0.0132869 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000010 seconds.
+  path: Assets/Assets/Art/Stylized 2D Space Shooter - Free
+  artifactKey: Guid(af81e3799a57cd341a6f631087cc1ff1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Art/Stylized 2D Space Shooter - Free using Guid(af81e3799a57cd341a6f631087cc1ff1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '1069b53489876bf05e460084c4614b91') in 0.0092549 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000011 seconds.
+  path: Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Small/Pickup_3_B_Small.png
+  artifactKey: Guid(d66ff8e17a1a9f74baab78a0bd045923) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Small/Pickup_3_B_Small.png using Guid(d66ff8e17a1a9f74baab78a0bd045923) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '9f76973af6eec7e8f27481c67cee50e3') in 0.0121184 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Large/Missile_D_Large.png
+  artifactKey: Guid(1229edb283915954aa1f1a3fe7dd27a3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Large/Missile_D_Large.png using Guid(1229edb283915954aa1f1a3fe7dd27a3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'ddd2b044794d40d762c4724e897a51a9') in 0.0114864 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Medium - No light/Ship_2_D_Medium_NoLight.png
+  artifactKey: Guid(bb31cdf545ada604c8ecaafab983bb4c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Medium - No light/Ship_2_D_Medium_NoLight.png using Guid(bb31cdf545ada604c8ecaafab983bb4c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'c594203bce836f345abb1100facd229a') in 0.0134146 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Small - No light/Ship_2_A_Small_NoLight.png
+  artifactKey: Guid(4974afe8aba8e6c4d88365788f419c25) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Small - No light/Ship_2_A_Small_NoLight.png using Guid(4974afe8aba8e6c4d88365788f419c25) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'af994c5d0c855d8ec19e731d154431a0') in 0.0121995 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Large - No light/Pickup_2_E_Large_NoLight.png
+  artifactKey: Guid(7b92f246880a755409f36ce693614556) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Large - No light/Pickup_2_E_Large_NoLight.png using Guid(7b92f246880a755409f36ce693614556) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'cfe8729cc2222f74701584ea6ab0f284') in 0.0119803 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Small - No light/Enemy_3_B_Small_NoLight.png
+  artifactKey: Guid(e5313c4867844fd4e82837f347038f40) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Small - No light/Enemy_3_B_Small_NoLight.png using Guid(e5313c4867844fd4e82837f347038f40) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'bd5c42f6c2e6133321b01ad451658a44') in 0.0119698 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Medium - No light/Missile_E_Medium_NoLight.png
+  artifactKey: Guid(df80e47a9d8d43c46a8fb1949e56d3f2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Medium - No light/Missile_E_Medium_NoLight.png using Guid(df80e47a9d8d43c46a8fb1949e56d3f2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a74f992fdc9278ff80d29ca56d23b2c3') in 0.0134485 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000010 seconds.
+  path: Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Small/Enemy_4_A_Small.png
+  artifactKey: Guid(8658726918f0f1c40a7c47bdaea61ef0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Small/Enemy_4_A_Small.png using Guid(8658726918f0f1c40a7c47bdaea61ef0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '7d8666779d65fc9418604db358aba379') in 0.0133146 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Large/Pickup_1_A_Large.png
+  artifactKey: Guid(5f90cd983b6d70341910b7cdeeb8af91) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Large/Pickup_1_A_Large.png using Guid(5f90cd983b6d70341910b7cdeeb8af91) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'eeac1d34fa9acb5d7c35bad7a3766e45') in 0.0125454 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Medium/Ship_1_A_Medium.png
+  artifactKey: Guid(4a2c58b97584433418a837b65218a045) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Medium/Ship_1_A_Medium.png using Guid(4a2c58b97584433418a837b65218a045) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '235bbc408c143a66234495099f1bbfb4') in 0.0114425 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000010 seconds.
+  path: Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Medium - No light/Ship_2_C_Medium_NoLight.png
+  artifactKey: Guid(070fa54a0d0a0344eafd8ca6410c5796) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Medium - No light/Ship_2_C_Medium_NoLight.png using Guid(070fa54a0d0a0344eafd8ca6410c5796) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'ead5e904119b5841511a98abda575cb6') in 0.0126439 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000011 seconds.
+  path: Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Small - No light/Enemy_1_C_Small_NoLight.png
+  artifactKey: Guid(c6a325c8f9bf9954998df07268e7bd76) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Small - No light/Enemy_1_C_Small_NoLight.png using Guid(c6a325c8f9bf9954998df07268e7bd76) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '1f127d2f89cdb2232569177e825b23bf') in 0.0133344 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000010 seconds.
+  path: Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Small - No light/Missile_E_Small_NoLight.png
+  artifactKey: Guid(c03da59594cb4d645b3f94bdee97b018) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Small - No light/Missile_E_Small_NoLight.png using Guid(c03da59594cb4d645b3f94bdee97b018) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '005b91d6909245e6dc4bb0c464929adf') in 0.0121668 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Small - No light/Ship_1_A_Small_NoLight.png
+  artifactKey: Guid(b83a6cb7615139a409230cab96afc71a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Small - No light/Ship_1_A_Small_NoLight.png using Guid(b83a6cb7615139a409230cab96afc71a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b7fc4874ea1aaf7582f1b2a407c4979e') in 0.0140095 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000011 seconds.
+  path: Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Large/Enemy_2_B_Large.png
+  artifactKey: Guid(3519fd60cfb78fc4aabc3486818618e0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Large/Enemy_2_B_Large.png using Guid(3519fd60cfb78fc4aabc3486818618e0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'e149413d4c04202191282a74c5ce82c6') in 0.0103629 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000011 seconds.
+  path: Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Small/Enemy_2_B_Small.png
+  artifactKey: Guid(1e06a1a2503f8d74d942d37110d27fa3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Small/Enemy_2_B_Small.png using Guid(1e06a1a2503f8d74d942d37110d27fa3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a09933ba7af80b483917f6109cc82ac2') in 0.0113655 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Small/Pickup_1_C_Small.png
+  artifactKey: Guid(96c182b6841f29744b1875cf1f114cd5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Small/Pickup_1_C_Small.png using Guid(96c182b6841f29744b1875cf1f114cd5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '9accec307b0396ba89f00ebc0c126f81') in 0.0119682 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Large/Pickup_2_A_Large.png
+  artifactKey: Guid(9c8b5c8e98753e849b72e27b6dddb0d9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Large/Pickup_2_A_Large.png using Guid(9c8b5c8e98753e849b72e27b6dddb0d9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'fdae693cc54abb1d89c2efa4b93e8162') in 0.0118544 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000011 seconds.
+  path: Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Medium/Ship_1_D_Medium.png
+  artifactKey: Guid(c8c9f97e47dd8a343808fa99d1e16c79) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Medium/Ship_1_D_Medium.png using Guid(c8c9f97e47dd8a343808fa99d1e16c79) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '823732c447b5ceaec5b02f098c939c7b') in 0.0122651 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000010 seconds.
+  path: Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Medium/Ship_2_C_Medium.png
+  artifactKey: Guid(6bdc55fa15037804eb4bf073c9a71238) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Medium/Ship_2_C_Medium.png using Guid(6bdc55fa15037804eb4bf073c9a71238) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'ed3276d03453facf9957de289b1aab13') in 0.0131051 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000010 seconds.
+  path: Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Medium/Enemy_1_C_Medium.png
+  artifactKey: Guid(a696aedc20f96ca42be97fda786a93e3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Medium/Enemy_1_C_Medium.png using Guid(a696aedc20f96ca42be97fda786a93e3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '70d0e80563398d6b61405a35a8e43850') in 0.0124548 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000011 seconds.
+  path: Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Large - No light/Missile_B_Large_NoLight.png
+  artifactKey: Guid(bfd5495bd74d7314093b2c434b5a5d6c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Large - No light/Missile_B_Large_NoLight.png using Guid(bfd5495bd74d7314093b2c434b5a5d6c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '4dace741746d86b5d558a28cc2f8bdb4') in 0.0127193 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Large - No light/Pickup_1_B_Large_NoLight.png
+  artifactKey: Guid(cc2d00bb49c8ad847a42c32e6699e3f8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Large - No light/Pickup_1_B_Large_NoLight.png using Guid(cc2d00bb49c8ad847a42c32e6699e3f8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '0fc384e1258d20174607213837054876') in 0.0118652 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Medium - No light/Enemy_1_A_Medium_NoLight.png
+  artifactKey: Guid(fb2edaadc51315c49893cdd77a92fc0c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Medium - No light/Enemy_1_A_Medium_NoLight.png using Guid(fb2edaadc51315c49893cdd77a92fc0c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '04bd4911add8357da89973ccf7101c52') in 0.0120494 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Large - No light/Enemy_4_D_Large_NoLight.png
+  artifactKey: Guid(9fe97a0c4a89261429cf513e03cfaa79) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Large - No light/Enemy_4_D_Large_NoLight.png using Guid(9fe97a0c4a89261429cf513e03cfaa79) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'ac40cdbdafae5d78f502d07588208be1') in 0.0135839 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Large - No light/Enemy_2_A_Large_NoLight.png
+  artifactKey: Guid(8962b3bb5316eb44b99aef6f75a823e3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Large - No light/Enemy_2_A_Large_NoLight.png using Guid(8962b3bb5316eb44b99aef6f75a823e3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '444e96d1bdbb69991b6ced276517d0ba') in 0.0123197 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Medium - No light/Enemy_3_A_Medium_NoLight.png
+  artifactKey: Guid(26447bdd5ea530345b519d76d8f62395) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Medium - No light/Enemy_3_A_Medium_NoLight.png using Guid(26447bdd5ea530345b519d76d8f62395) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '4d9a6af2c5a818abf76e492f20c46482') in 0.0113392 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000011 seconds.
+  path: Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Medium - No light/Ship_2_E_Medium_NoLight.png
+  artifactKey: Guid(a5d363fb1ea665344b6e9d4f8cf1b9dc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Medium - No light/Ship_2_E_Medium_NoLight.png using Guid(a5d363fb1ea665344b6e9d4f8cf1b9dc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'e48b6b1bc538108881e8922a9ccae16e') in 0.0113134 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Large - No light
+  artifactKey: Guid(3353f9d4ea67f29488541d5c3946aca0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Large - No light using Guid(3353f9d4ea67f29488541d5c3946aca0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a84fb5840eac6a5e0aba6ea0af7c7224') in 0.0090877 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Small - No light/Enemy_4_D_Small_NoLight.png
+  artifactKey: Guid(d29abc4783c05cd4182eede23ba076b0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Small - No light/Enemy_4_D_Small_NoLight.png using Guid(d29abc4783c05cd4182eede23ba076b0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '23225a21b85c2b64d71bbb8bc9e017cf') in 0.0124845 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Medium/Enemy_4_C_Medium.png
+  artifactKey: Guid(6abe966ff53f96c469d194f90072fc15) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Medium/Enemy_4_C_Medium.png using Guid(6abe966ff53f96c469d194f90072fc15) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b0ba869012bf6fd25d3531015b02f6bd') in 0.0120117 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000009 seconds.
+  path: Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Large/Enemy_3_B_Large.png
+  artifactKey: Guid(46dd7cff60a276b4182d0160d7c6e7be) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Large/Enemy_3_B_Large.png using Guid(46dd7cff60a276b4182d0160d7c6e7be) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'bf76fc4a45c63a30dbc73d6222c4c23e') in 0.010436 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Small/Missile_B_Small.png
+  artifactKey: Guid(34da14dfea8fc9447b41645fe46c09fb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Small/Missile_B_Small.png using Guid(34da14dfea8fc9447b41645fe46c09fb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b7ec8116dda04348af34fa6ce711f066') in 0.0120321 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000010 seconds.
+  path: Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Small - No light/Ship_2_C_Small_NoLight.png
+  artifactKey: Guid(e332401f81cf1f845b12d44b5806ee15) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Small - No light/Ship_2_C_Small_NoLight.png using Guid(e332401f81cf1f845b12d44b5806ee15) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'aea6fe7ad0fa72203ff107c0a2a911c2') in 0.0117073 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000010 seconds.
+  path: Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Medium - No light/Enemy_1_D_Medium_NoLight.png
+  artifactKey: Guid(8369f2f245dcc6a448ea54c4818238a8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Medium - No light/Enemy_1_D_Medium_NoLight.png using Guid(8369f2f245dcc6a448ea54c4818238a8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '87af9b0ab15a64c1c96d8ade373c1f62') in 0.0122714 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Medium - No light/Pickup_2_E_Medium_NoLight.png
+  artifactKey: Guid(36123378823cfdc4ab31fef83b29a53d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Medium - No light/Pickup_2_E_Medium_NoLight.png using Guid(36123378823cfdc4ab31fef83b29a53d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'e75bc136a6e7fd8c728cb7524193e2e2') in 0.0134271 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Large/Enemy_4_C_Large.png
+  artifactKey: Guid(95c99854c9d758c43953497c4551b877) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Large/Enemy_4_C_Large.png using Guid(95c99854c9d758c43953497c4551b877) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '224cf3441016885de1f109e615a6f3c0') in 0.0125367 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Large/Enemy_3_A_Large.png
+  artifactKey: Guid(20e588a3e354f224b903c78aaa47296e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Large/Enemy_3_A_Large.png using Guid(20e588a3e354f224b903c78aaa47296e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'c450292df86a16fa6c2f87c14af8e320') in 0.012109 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Large - No light/Ship_1_B_Large_NoLight.png
+  artifactKey: Guid(433646de51e0a4b48b0bad04a00b8c5e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Large - No light/Ship_1_B_Large_NoLight.png using Guid(433646de51e0a4b48b0bad04a00b8c5e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '0ec692b9f036c39616a7e1135b376062') in 0.0129659 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Small - No light
+  artifactKey: Guid(5794faa94cff7984fbe93e5ee77b43b5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Small - No light using Guid(5794faa94cff7984fbe93e5ee77b43b5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '2d6478f0c01012774b88e45d1e375e7c') in 0.0086341 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 7.594311 seconds.
+  path: Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Large/Enemy_1_C_Large.png
+  artifactKey: Guid(c2e5154a3e65acc4ca197c4260cc07c0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Large/Enemy_1_C_Large.png using Guid(c2e5154a3e65acc4ca197c4260cc07c0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'fd2a74bb467868c31962ed95a52e7d9e') in 0.060829 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Large/Pickup_3_D_Large.png
+  artifactKey: Guid(7e43e887c177c3148aa5b2dc0e8c40f2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Large/Pickup_3_D_Large.png using Guid(7e43e887c177c3148aa5b2dc0e8c40f2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '78b0b9a0336f62328ebf5e2ec9d92a69') in 0.0151222 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Large/Pickup_2_A_Large.png
+  artifactKey: Guid(9c8b5c8e98753e849b72e27b6dddb0d9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Large/Pickup_2_A_Large.png using Guid(9c8b5c8e98753e849b72e27b6dddb0d9) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '41d44926ba59b584a24a1ca4c81518f2') in 0.0169309 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Large/Pickup_3_A_Large.png
+  artifactKey: Guid(a45d85ddcb096254c8e74695323c6a5e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Large/Pickup_3_A_Large.png using Guid(a45d85ddcb096254c8e74695323c6a5e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '99866202789696c7845d32015f569c24') in 0.0157823 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Large/Ship_2_A_Large.png
+  artifactKey: Guid(70934dd5e4b22074cbfbd39136f80035) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Large/Ship_2_A_Large.png using Guid(70934dd5e4b22074cbfbd39136f80035) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '9ec7f5dcc8dd0424741d8558c2d07b02') in 0.0147148 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Large/Missile_C_Large.png
+  artifactKey: Guid(d26b0f548e9883d4eb87864d99c828c9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Large/Missile_C_Large.png using Guid(d26b0f548e9883d4eb87864d99c828c9) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '9f831dd52cc2221cea20456f0c0bb107') in 0.0151069 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Large/Enemy_2_B_Large.png
+  artifactKey: Guid(3519fd60cfb78fc4aabc3486818618e0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Large/Enemy_2_B_Large.png using Guid(3519fd60cfb78fc4aabc3486818618e0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ee87d118cadb6437e9eb53d4fcd1d122') in 0.0128577 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 11.051684 seconds.
+  path: Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Medium/Enemy_1_C_Medium.png
+  artifactKey: Guid(a696aedc20f96ca42be97fda786a93e3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Medium/Enemy_1_C_Medium.png using Guid(a696aedc20f96ca42be97fda786a93e3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '76f8c47b465195d145eb0194957886e3') in 0.019151 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Medium/Missile_A_Medium.png
+  artifactKey: Guid(4938d4fb12553d34995be6aeca3118e4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Medium/Missile_A_Medium.png using Guid(4938d4fb12553d34995be6aeca3118e4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'd4639896f9d1308acba067afc3995357') in 0.0163337 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Medium/Ship_1_C_Medium.png
+  artifactKey: Guid(9ffdeca0da196d44f80ca3e8fdfbf684) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Medium/Ship_1_C_Medium.png using Guid(9ffdeca0da196d44f80ca3e8fdfbf684) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '410ffe61ef59fc8223f8cfe1b12d2710') in 0.0157345 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Medium/Enemy_2_A_Medium.png
+  artifactKey: Guid(eb8b99d099fd5f240b682944aa0f0b8c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Medium/Enemy_2_A_Medium.png using Guid(eb8b99d099fd5f240b682944aa0f0b8c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b48fdc927e6a2dc9e51b0bad04a7fd36') in 0.0176683 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Medium/Pickup_2_D_Medium.png
+  artifactKey: Guid(94cfbc7054997d04597e711988ddc78f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Medium/Pickup_2_D_Medium.png using Guid(94cfbc7054997d04597e711988ddc78f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '57e2674cd4137f523366fcbcaf18c9fc') in 0.0143716 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Medium/Enemy_3_B_Medium.png
+  artifactKey: Guid(818740ff7053677409557ac70aec2cbd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Medium/Enemy_3_B_Medium.png using Guid(818740ff7053677409557ac70aec2cbd) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '818e99c01472f824ae41fe2fb8f616cc') in 0.0147381 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Medium/Ship_2_B_Medium.png
+  artifactKey: Guid(74fd76772e171e544a37171ee30eb050) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Art/Stylized 2D Space Shooter - Free/Sprites/Medium/Ship_2_B_Medium.png using Guid(74fd76772e171e544a37171ee30eb050) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b381479edaa8469e3db2c798abf538a1') in 0.0153119 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0

@@ -1,0 +1,341 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\KRONO5\\Documents\\Unity\\Unity Projects\\SpaceShooterOECM\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{02F1E235-7947-9489-59B8-1334A339C456}|Assembly-CSharp.csproj|c:\\users\\krono5\\documents\\unity\\unity projects\\spaceshooteroecm\\assets\\resources\\scripts\\enemies\\chaserenemy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02F1E235-7947-9489-59B8-1334A339C456}|Assembly-CSharp.csproj|solutionrelative:assets\\resources\\scripts\\enemies\\chaserenemy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02F1E235-7947-9489-59B8-1334A339C456}|Assembly-CSharp.csproj|c:\\users\\krono5\\documents\\unity\\unity projects\\spaceshooteroecm\\assets\\resources\\scripts\\enemies\\asteroid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02F1E235-7947-9489-59B8-1334A339C456}|Assembly-CSharp.csproj|solutionrelative:assets\\resources\\scripts\\enemies\\asteroid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02F1E235-7947-9489-59B8-1334A339C456}|Assembly-CSharp.csproj|C:\\Users\\KRONO5\\Documents\\Unity\\Unity Projects\\SpaceShooterOECM\\assets\\resources\\scripts\\enemies\\enemy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02F1E235-7947-9489-59B8-1334A339C456}|Assembly-CSharp.csproj|solutionrelative:assets\\resources\\scripts\\enemies\\enemy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02F1E235-7947-9489-59B8-1334A339C456}|Assembly-CSharp.csproj|C:\\Users\\KRONO5\\Documents\\Unity\\Unity Projects\\SpaceShooterOECM\\assets\\resources\\scripts\\player\\playermovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02F1E235-7947-9489-59B8-1334A339C456}|Assembly-CSharp.csproj|solutionrelative:assets\\resources\\scripts\\player\\playermovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02F1E235-7947-9489-59B8-1334A339C456}|Assembly-CSharp.csproj|C:\\Users\\KRONO5\\Documents\\Unity\\Unity Projects\\SpaceShooterOECM\\assets\\resources\\scripts\\player\\playerweapon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02F1E235-7947-9489-59B8-1334A339C456}|Assembly-CSharp.csproj|solutionrelative:assets\\resources\\scripts\\player\\playerweapon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02F1E235-7947-9489-59B8-1334A339C456}|Assembly-CSharp.csproj|C:\\Users\\KRONO5\\Documents\\Unity\\Unity Projects\\SpaceShooterOECM\\assets\\resources\\scripts\\core\\uicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02F1E235-7947-9489-59B8-1334A339C456}|Assembly-CSharp.csproj|solutionrelative:assets\\resources\\scripts\\core\\uicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\KRONO5\\Documents\\Unity\\Unity Projects\\SpaceShooterOECM\\Assets\\Assets\\Scripts\\Player\\PlayerWeapon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Assets\\Scripts\\Player\\PlayerWeapon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\KRONO5\\Documents\\Unity\\Unity Projects\\SpaceShooterOECM\\Assets\\Assets\\Scripts\\Menus\\MenuManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Assets\\Scripts\\Menus\\MenuManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\KRONO5\\Documents\\Unity\\Unity Projects\\SpaceShooterOECM\\Assets\\Assets\\Scripts\\Menus\\MenuParallax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Assets\\Scripts\\Menus\\MenuParallax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\KRONO5\\Documents\\Unity\\Unity Projects\\SpaceShooterOECM\\Assets\\Assets\\Scripts\\Core\\GameManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Assets\\Scripts\\Core\\GameManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\KRONO5\\Documents\\Unity\\Unity Projects\\SpaceShooterOECM\\Assets\\Assets\\Scripts\\Core\\UIController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Assets\\Scripts\\Core\\UIController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\KRONO5\\Documents\\Unity\\Unity Projects\\SpaceShooterOECM\\Assets\\Assets\\Scripts\\Core\\ParallaxBackground.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Assets\\Scripts\\Core\\ParallaxBackground.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\KRONO5\\Documents\\Unity\\Unity Projects\\SpaceShooterOECM\\Assets\\Assets\\Scripts\\Player\\PlayerMovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Assets\\Scripts\\Player\\PlayerMovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\KRONO5\\Documents\\Unity\\Unity Projects\\SpaceShooterOECM\\Assets\\Assets\\Scripts\\Core\\ObjectPool.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Assets\\Scripts\\Core\\ObjectPool.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\KRONO5\\Documents\\Unity\\Unity Projects\\SpaceShooterOECM\\Assets\\Assets\\Scripts\\Enemies\\Asteroid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Assets\\Scripts\\Enemies\\Asteroid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\KRONO5\\Documents\\Unity\\Unity Projects\\SpaceShooterOECM\\Assets\\Assets\\Scripts\\Enemies\\EnemySpawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Assets\\Scripts\\Enemies\\EnemySpawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\KRONO5\\Documents\\Unity\\Unity Projects\\SpaceShooterOECM\\Assets\\Assets\\Scripts\\Enemies\\Enemy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Assets\\Scripts\\Enemies\\Enemy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\KRONO5\\Documents\\Unity\\Unity Projects\\SpaceShooterOECM\\Assets\\Assets\\Scripts\\Core\\Effects.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Assets\\Scripts\\Core\\Effects.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\KRONO5\\Documents\\Unity\\Unity Projects\\SpaceShooterOECM\\Assets\\Assets\\Scripts\\Core\\Projectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Assets\\Scripts\\Core\\Projectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\KRONO5\\Documents\\Unity\\Unity Projects\\SpaceShooterOECM\\Assets\\Assets\\Scripts\\Core\\IDamageable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Assets\\Scripts\\Core\\IDamageable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ChaserEnemy.cs",
+              "DocumentMoniker": "C:\\Users\\KRONO5\\Documents\\Unity\\Unity Projects\\SpaceShooterOECM\\Assets\\Resources\\Scripts\\Enemies\\ChaserEnemy.cs",
+              "RelativeDocumentMoniker": "Assets\\Resources\\Scripts\\Enemies\\ChaserEnemy.cs",
+              "ToolTip": "C:\\Users\\KRONO5\\Documents\\Unity\\Unity Projects\\SpaceShooterOECM\\Assets\\Resources\\Scripts\\Enemies\\ChaserEnemy.cs",
+              "RelativeToolTip": "Assets\\Resources\\Scripts\\Enemies\\ChaserEnemy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T09:54:38.084Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Asteroid.cs",
+              "DocumentMoniker": "C:\\Users\\KRONO5\\Documents\\Unity\\Unity Projects\\SpaceShooterOECM\\Assets\\Resources\\Scripts\\Enemies\\Asteroid.cs",
+              "RelativeDocumentMoniker": "Assets\\Resources\\Scripts\\Enemies\\Asteroid.cs",
+              "ToolTip": "C:\\Users\\KRONO5\\Documents\\Unity\\Unity Projects\\SpaceShooterOECM\\Assets\\Resources\\Scripts\\Enemies\\Asteroid.cs",
+              "RelativeToolTip": "Assets\\Resources\\Scripts\\Enemies\\Asteroid.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T09:50:51.809Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PlayerMovement.cs",
+              "DocumentMoniker": "C:\\Users\\KRONO5\\Documents\\Unity\\Unity Projects\\SpaceShooterOECM\\Assets\\Resources\\Scripts\\Player\\PlayerMovement.cs",
+              "RelativeDocumentMoniker": "Assets\\Resources\\Scripts\\Player\\PlayerMovement.cs",
+              "ToolTip": "C:\\Users\\KRONO5\\Documents\\Unity\\Unity Projects\\SpaceShooterOECM\\Assets\\Resources\\Scripts\\Player\\PlayerMovement.cs",
+              "RelativeToolTip": "Assets\\Resources\\Scripts\\Player\\PlayerMovement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T09:46:10.205Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PlayerWeapon.cs",
+              "DocumentMoniker": "C:\\Users\\KRONO5\\Documents\\Unity\\Unity Projects\\SpaceShooterOECM\\Assets\\Resources\\Scripts\\Player\\PlayerWeapon.cs",
+              "RelativeDocumentMoniker": "Assets\\Resources\\Scripts\\Player\\PlayerWeapon.cs",
+              "ToolTip": "C:\\Users\\KRONO5\\Documents\\Unity\\Unity Projects\\SpaceShooterOECM\\Assets\\Resources\\Scripts\\Player\\PlayerWeapon.cs",
+              "RelativeToolTip": "Assets\\Resources\\Scripts\\Player\\PlayerWeapon.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T09:38:57.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Enemy.cs",
+              "DocumentMoniker": "C:\\Users\\KRONO5\\Documents\\Unity\\Unity Projects\\SpaceShooterOECM\\Assets\\Resources\\Scripts\\Enemies\\Enemy.cs",
+              "RelativeDocumentMoniker": "Assets\\Resources\\Scripts\\Enemies\\Enemy.cs",
+              "ToolTip": "C:\\Users\\KRONO5\\Documents\\Unity\\Unity Projects\\SpaceShooterOECM\\Assets\\Resources\\Scripts\\Enemies\\Enemy.cs",
+              "RelativeToolTip": "Assets\\Resources\\Scripts\\Enemies\\Enemy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T09:36:51.124Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UIController.cs",
+              "DocumentMoniker": "C:\\Users\\KRONO5\\Documents\\Unity\\Unity Projects\\SpaceShooterOECM\\Assets\\Resources\\Scripts\\Core\\UIController.cs",
+              "RelativeDocumentMoniker": "Assets\\Resources\\Scripts\\Core\\UIController.cs",
+              "ToolTip": "C:\\Users\\KRONO5\\Documents\\Unity\\Unity Projects\\SpaceShooterOECM\\Assets\\Resources\\Scripts\\Core\\UIController.cs",
+              "RelativeToolTip": "Assets\\Resources\\Scripts\\Core\\UIController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T09:32:17.533Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MenuManager.cs",
+              "DocumentMoniker": "C:\\Users\\KRONO5\\Documents\\Unity\\Unity Projects\\SpaceShooterOECM\\Assets\\Assets\\Scripts\\Menus\\MenuManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Assets\\Scripts\\Menus\\MenuManager.cs",
+              "ToolTip": "C:\\Users\\KRONO5\\Documents\\Unity\\Unity Projects\\SpaceShooterOECM\\Assets\\Assets\\Scripts\\Menus\\MenuManager.cs",
+              "RelativeToolTip": "Assets\\Assets\\Scripts\\Menus\\MenuManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T07:57:47.153Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MenuParallax.cs",
+              "DocumentMoniker": "C:\\Users\\KRONO5\\Documents\\Unity\\Unity Projects\\SpaceShooterOECM\\Assets\\Assets\\Scripts\\Menus\\MenuParallax.cs",
+              "RelativeDocumentMoniker": "Assets\\Assets\\Scripts\\Menus\\MenuParallax.cs",
+              "ToolTip": "C:\\Users\\KRONO5\\Documents\\Unity\\Unity Projects\\SpaceShooterOECM\\Assets\\Assets\\Scripts\\Menus\\MenuParallax.cs",
+              "RelativeToolTip": "Assets\\Assets\\Scripts\\Menus\\MenuParallax.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T07:45:35.777Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GameManager.cs",
+              "DocumentMoniker": "C:\\Users\\KRONO5\\Documents\\Unity\\Unity Projects\\SpaceShooterOECM\\Assets\\Assets\\Scripts\\Core\\GameManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Assets\\Scripts\\Core\\GameManager.cs",
+              "ToolTip": "C:\\Users\\KRONO5\\Documents\\Unity\\Unity Projects\\SpaceShooterOECM\\Assets\\Assets\\Scripts\\Core\\GameManager.cs",
+              "RelativeToolTip": "Assets\\Assets\\Scripts\\Core\\GameManager.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAwwEYAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T08:51:26.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UIController.cs",
+              "DocumentMoniker": "C:\\Users\\KRONO5\\Documents\\Unity\\Unity Projects\\SpaceShooterOECM\\Assets\\Assets\\Scripts\\Core\\UIController.cs",
+              "RelativeDocumentMoniker": "Assets\\Assets\\Scripts\\Core\\UIController.cs",
+              "ToolTip": "C:\\Users\\KRONO5\\Documents\\Unity\\Unity Projects\\SpaceShooterOECM\\Assets\\Assets\\Scripts\\Core\\UIController.cs",
+              "RelativeToolTip": "Assets\\Assets\\Scripts\\Core\\UIController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T07:42:07.205Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ParallaxBackground.cs",
+              "DocumentMoniker": "C:\\Users\\KRONO5\\Documents\\Unity\\Unity Projects\\SpaceShooterOECM\\Assets\\Assets\\Scripts\\Core\\ParallaxBackground.cs",
+              "RelativeDocumentMoniker": "Assets\\Assets\\Scripts\\Core\\ParallaxBackground.cs",
+              "ToolTip": "C:\\Users\\KRONO5\\Documents\\Unity\\Unity Projects\\SpaceShooterOECM\\Assets\\Assets\\Scripts\\Core\\ParallaxBackground.cs",
+              "RelativeToolTip": "Assets\\Assets\\Scripts\\Core\\ParallaxBackground.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T20:46:53.913Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PlayerMovement.cs",
+              "DocumentMoniker": "C:\\Users\\KRONO5\\Documents\\Unity\\Unity Projects\\SpaceShooterOECM\\Assets\\Assets\\Scripts\\Player\\PlayerMovement.cs",
+              "RelativeDocumentMoniker": "Assets\\Assets\\Scripts\\Player\\PlayerMovement.cs",
+              "ToolTip": "C:\\Users\\KRONO5\\Documents\\Unity\\Unity Projects\\SpaceShooterOECM\\Assets\\Assets\\Scripts\\Player\\PlayerMovement.cs",
+              "RelativeToolTip": "Assets\\Assets\\Scripts\\Player\\PlayerMovement.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAmwBsAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T08:19:10.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ObjectPool.cs",
+              "DocumentMoniker": "C:\\Users\\KRONO5\\Documents\\Unity\\Unity Projects\\SpaceShooterOECM\\Assets\\Assets\\Scripts\\Core\\ObjectPool.cs",
+              "RelativeDocumentMoniker": "Assets\\Assets\\Scripts\\Core\\ObjectPool.cs",
+              "ToolTip": "C:\\Users\\KRONO5\\Documents\\Unity\\Unity Projects\\SpaceShooterOECM\\Assets\\Assets\\Scripts\\Core\\ObjectPool.cs",
+              "RelativeToolTip": "Assets\\Assets\\Scripts\\Core\\ObjectPool.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T08:09:36.463Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PlayerWeapon.cs",
+              "DocumentMoniker": "C:\\Users\\KRONO5\\Documents\\Unity\\Unity Projects\\SpaceShooterOECM\\Assets\\Assets\\Scripts\\Player\\PlayerWeapon.cs",
+              "RelativeDocumentMoniker": "Assets\\Assets\\Scripts\\Player\\PlayerWeapon.cs",
+              "ToolTip": "C:\\Users\\KRONO5\\Documents\\Unity\\Unity Projects\\SpaceShooterOECM\\Assets\\Assets\\Scripts\\Player\\PlayerWeapon.cs",
+              "RelativeToolTip": "Assets\\Assets\\Scripts\\Player\\PlayerWeapon.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T08:20:17.709Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Asteroid.cs",
+              "DocumentMoniker": "C:\\Users\\KRONO5\\Documents\\Unity\\Unity Projects\\SpaceShooterOECM\\Assets\\Assets\\Scripts\\Enemies\\Asteroid.cs",
+              "RelativeDocumentMoniker": "Assets\\Assets\\Scripts\\Enemies\\Asteroid.cs",
+              "ToolTip": "C:\\Users\\KRONO5\\Documents\\Unity\\Unity Projects\\SpaceShooterOECM\\Assets\\Assets\\Scripts\\Enemies\\Asteroid.cs",
+              "RelativeToolTip": "Assets\\Assets\\Scripts\\Enemies\\Asteroid.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T08:30:07.918Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "EnemySpawner.cs",
+              "DocumentMoniker": "C:\\Users\\KRONO5\\Documents\\Unity\\Unity Projects\\SpaceShooterOECM\\Assets\\Assets\\Scripts\\Enemies\\EnemySpawner.cs",
+              "RelativeDocumentMoniker": "Assets\\Assets\\Scripts\\Enemies\\EnemySpawner.cs",
+              "ToolTip": "C:\\Users\\KRONO5\\Documents\\Unity\\Unity Projects\\SpaceShooterOECM\\Assets\\Assets\\Scripts\\Enemies\\EnemySpawner.cs",
+              "RelativeToolTip": "Assets\\Assets\\Scripts\\Enemies\\EnemySpawner.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T08:35:26.855Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Enemy.cs",
+              "DocumentMoniker": "C:\\Users\\KRONO5\\Documents\\Unity\\Unity Projects\\SpaceShooterOECM\\Assets\\Assets\\Scripts\\Enemies\\Enemy.cs",
+              "RelativeDocumentMoniker": "Assets\\Assets\\Scripts\\Enemies\\Enemy.cs",
+              "ToolTip": "C:\\Users\\KRONO5\\Documents\\Unity\\Unity Projects\\SpaceShooterOECM\\Assets\\Assets\\Scripts\\Enemies\\Enemy.cs",
+              "RelativeToolTip": "Assets\\Assets\\Scripts\\Enemies\\Enemy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T08:32:08.793Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Effects.cs",
+              "DocumentMoniker": "C:\\Users\\KRONO5\\Documents\\Unity\\Unity Projects\\SpaceShooterOECM\\Assets\\Assets\\Scripts\\Core\\Effects.cs",
+              "RelativeDocumentMoniker": "Assets\\Assets\\Scripts\\Core\\Effects.cs",
+              "ToolTip": "C:\\Users\\KRONO5\\Documents\\Unity\\Unity Projects\\SpaceShooterOECM\\Assets\\Assets\\Scripts\\Core\\Effects.cs",
+              "RelativeToolTip": "Assets\\Assets\\Scripts\\Core\\Effects.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T02:22:08.917Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Projectile.cs",
+              "DocumentMoniker": "C:\\Users\\KRONO5\\Documents\\Unity\\Unity Projects\\SpaceShooterOECM\\Assets\\Assets\\Scripts\\Core\\Projectile.cs",
+              "RelativeDocumentMoniker": "Assets\\Assets\\Scripts\\Core\\Projectile.cs",
+              "ToolTip": "C:\\Users\\KRONO5\\Documents\\Unity\\Unity Projects\\SpaceShooterOECM\\Assets\\Assets\\Scripts\\Core\\Projectile.cs",
+              "RelativeToolTip": "Assets\\Assets\\Scripts\\Core\\Projectile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T08:14:36.293Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IDamageable.cs",
+              "DocumentMoniker": "C:\\Users\\KRONO5\\Documents\\Unity\\Unity Projects\\SpaceShooterOECM\\Assets\\Assets\\Scripts\\Core\\IDamageable.cs",
+              "RelativeDocumentMoniker": "Assets\\Assets\\Scripts\\Core\\IDamageable.cs",
+              "ToolTip": "C:\\Users\\KRONO5\\Documents\\Unity\\Unity Projects\\SpaceShooterOECM\\Assets\\Assets\\Scripts\\Core\\IDamageable.cs",
+              "RelativeToolTip": "Assets\\Assets\\Scripts\\Core\\IDamageable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T08:13:36.935Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
